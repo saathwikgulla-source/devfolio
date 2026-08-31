@@ -1,0 +1,64 @@
+:root {
+  --brand: #2563eb;
+  --bg: #f8fafc;
+  --ink: #0f172a;
+  --card-bg: #ffffff;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  color: var(--ink);
+  background-color: var(--bg);
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: var(--card-bg);
+}
+
+nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: var(--brand);
+}
+
+main {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: var(--card-bg);
+}
+
+@media (min-width: 600px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
